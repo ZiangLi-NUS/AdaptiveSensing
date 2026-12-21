@@ -1,0 +1,105 @@
+ADS Fabric Academic and Non-Commercial Research License
+Version 1.0
+
+Copyright (c) 2026 National University of Singapore.
+All rights reserved.
+
+This License applies to the source code, scripts, documentation and data in
+this repository (the "Software"). By using, copying, modifying or distributing
+the Software, You agree to the terms below.
+
+
+1. Definitions
+
+"Licensor" means the copyright holder named above.
+
+"You" means the individual or legal entity exercising rights under this
+License.
+
+"Non-Commercial Purpose" means academic research, teaching, education,
+personal study, or any other use that is not intended for, or directed
+towards, commercial advantage or monetary compensation. Research and teaching
+carried out by a non-profit university or research institute for its own
+purposes is a Non-Commercial Purpose.
+
+"Commercial Purpose" means any purpose that is not a Non-Commercial Purpose,
+including:
+  (a) using the Software, or anything derived from it, in a product or service
+      that is sold, licensed, leased or otherwise provided for a fee or other
+      commercial advantage;
+  (b) using the Software in the research, development, testing, validation or
+      regulatory submission of such a product or service;
+  (c) using the Software by or on behalf of a for-profit entity, including in
+      sponsored or contract research carried out for such an entity; and
+  (d) selling, sublicensing or otherwise commercially distributing the
+      Software or any work derived from it.
+
+
+2. Grant of rights
+
+Subject to the terms of this License, the Licensor grants You a worldwide,
+royalty-free, non-exclusive, non-transferable licence to use, copy, modify and
+distribute the Software, and works derived from it, solely for Non-Commercial
+Purposes.
+
+
+3. Conditions
+
+(a) Every copy or distribution of the Software, or of a work derived from it,
+    must include this License and the copyright notice above. Modified files
+    must state that You changed them.
+
+(b) Works derived from the Software may be distributed only under the terms
+    of this License.
+
+(c) Publications, theses and presentations that use results obtained with the
+    Software should cite:
+    Zhang, X., Li, Z., Chaturvedi, S. & Khudiyev, T. A pneumatically actuated sensor fibre for on-demand physiological monitoring. Manuscript in preparation (2026).
+    DOI: [to be added on publication]
+
+
+4. Commercial use
+
+Any use of the Software for a Commercial Purpose requires a separate written
+licence from the Licensor. Enquiries: khudiyev@nus.edu.sg
+
+
+5. No patent or trademark rights
+
+This License grants copyright permissions only. It does not grant, expressly
+or by implication, any licence or other right under any patent or patent
+application, including any patent rights relating to the ADS fabric system
+and methods described in the Software or in the associated publications, or
+under any trademark, trade name or logo of the Licensor.
+
+
+6. Termination
+
+Your rights under this License end automatically if You breach any of its
+terms. On termination You must stop using and distributing the Software and
+delete all copies in Your possession. Sections 5, 7, 8 and 9 survive
+termination.
+
+
+7. No warranty; not a medical device
+
+The Software is provided "as is", without warranty of any kind, express or
+implied, including any warranty of merchantability, fitness for a particular
+purpose or non-infringement. The Software is a research tool. It is not a
+medical device and must not be used for diagnosis, treatment or any other
+clinical decision. Parts of the Software control a pump that applies pressure
+to the body; You are responsible for using them only with suitable hardware
+safety limits and, for studies on people, with the required ethics approval.
+
+
+8. Limitation of liability
+
+To the maximum extent permitted by law, neither the Licensor nor the authors
+shall be liable for any claim, damages or other liability, whether in
+contract, tort or otherwise, arising from or in connection with the Software
+or its use.
+
+
+9. Governing law
+
+This License is governed by the laws of Singapore.
